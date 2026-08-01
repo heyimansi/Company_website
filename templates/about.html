@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Company About Page</h1>
+<p>The company address is {{ contact_address }} and the phone number is 
+  {{ phone_number }}.</p>
+{% endblock %}
+<h1>Company About Page</h1>
+<p>The company address is {{ contact_address }} and the phone number is 
+  {{ phone_number }}.</p>
+<p>The current date and time is: {% now "DATETIME_FORMAT" %}</p>
+<p>There are {{ inventory_list|length }} items of inventory.
+<ul>
+ {% for item in inventory_list %}
+ <li>{{ item }}</li>
+ {% endfor %}
+</ul>
+<p>{{ greeting| title }}</p>
+{% comment %}Add more content here!{% endcomment %}
